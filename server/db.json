@@ -1,0 +1,27 @@
+{
+  "posts": [
+    {
+      "title": "Tổng quan về ReactJS",
+      "image": "https://funix.edu.vn/wp-content/uploads/2021/12/c%C3%A1c-y%E1%BA%BFu-t%E1%BB%91-%E1%BA%A3nh-h%C6%B0%E1%BB%9Fng-ch%E1%BA%A5t-l%C6%B0%E1%BB%A3ng-code.jpg",
+      "status": true,
+      "id": 3
+    },
+    {
+      "title": "khánh",
+      "image": "",
+      "status": true,
+      "id": 4
+    },
+    {
+      "title": "s",
+      "status": false,
+      "id": 5
+    },
+    {
+      "title": "s",
+      "image": "",
+      "status": false,
+      "id": 6
+    }
+  ]
+}
